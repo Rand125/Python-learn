@@ -1,5 +1,0 @@
-fastapi
-uvicorn
-redis>=5
-Jinja2
-python-multipart
